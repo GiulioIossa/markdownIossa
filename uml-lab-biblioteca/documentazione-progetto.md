@@ -48,7 +48,7 @@ flowchart LR
         UC3(["Registrare prestito"])
         UC4(["Inizializzare prestito"])
         UC5(["Registrare prestito"])
-        UC4(["Inizializzare prestito"])
+        UC6(["Inizializzare prestito"])
     end
 
     Studente --> UC1
