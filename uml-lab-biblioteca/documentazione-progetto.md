@@ -39,7 +39,32 @@ Il sistema supporta la gestione di base di una biblioteca scolastica: consultazi
 *(Da completare nella Lezione 2 con Mermaid)*
 ```mermaid
 ```
+flowchart LR
+    Studente(["🎓 Studente"])
+    Docente(["👩‍🏫 Docente"])
+    {{DA COMPLETARE: aggiungi l'attore Biblio}}
 
+    subgraph SistemaBiblioteca ["Sistema Gestione Biblioteca Scolastica"]
+        UC1(["Consultare catalogo e cercare risorse"])
+        UC2(["Richiedere prestito"])
+        UC3(["Registrare prestito"])
+        {{DA COMPLETARE: aggiungi UC4, UC5 e UC6}}
+    end
+
+    Studente --> UC1
+    Studente --> UC2
+    Docente --> UC1
+    Docente --> UC2
+    {{DA COMPLETARE: collega Biblio a UC1, UC3 e UC4}}
+
+    UC2 -.->|"&lt;&lt;include&gt;&gt;"| UC5
+    {{DA COMPLETARE: aggiungi <<include>> di UC3 verso UC5 e <<extend>> di UC6 verso UC4}}
+
+    classDef actor fill:#1e3a8a,stroke:#3b82f6,color:#fff,stroke-width:2px;
+    classDef usecase fill:#2563eb,stroke:#1d4ed8,color:#fff,stroke-width:2px;
+
+    class Studente,Docente actor;
+    class UC1,UC2,UC3 usecase;
 ---
 
 ## 4. Diagramma delle Classi
