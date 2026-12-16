@@ -38,7 +38,6 @@ Il sistema supporta la gestione di base di una biblioteca scolastica: consultazi
 ## 3. Diagramma dei Casi d'Uso
 *(Da completare nella Lezione 2 con Mermaid)*
 ```mermaid
-```
 flowchart LR
     Studente(["🎓 Studente"])
     Docente(["👩‍🏫 Docente"])
@@ -65,6 +64,8 @@ flowchart LR
 
     class Studente,Docente actor;
     class UC1,UC2,UC3 usecase;
+```
+
 ---
 
 ## 4. Diagramma delle Classi
