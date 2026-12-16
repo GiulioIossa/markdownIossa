@@ -47,8 +47,8 @@ flowchart LR
         UC2(["Richiedere prestito"])
         UC3(["Registrare prestito"])
         UC4(["Verificare disponibilità copia"])
-        UC5(["Segnalare ritardo/sollecito "])
-        UC6(["Registrare restituzione"])
+        UC5(["Registrare restituzione"])
+        UC6(["Segnalare ritardo/sollecito"])
     end
 
     Studente --> UC1
