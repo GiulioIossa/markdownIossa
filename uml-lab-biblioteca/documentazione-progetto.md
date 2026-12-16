@@ -40,7 +40,7 @@ Il sistema supporta la gestione di base di una biblioteca scolastica: consultazi
 flowchart LR
     Studente(["🎓 Studente"])
     Docente(["👩‍🏫 Docente"])
-    Biblio([" Biblioteca"])
+    Biblio(["📚 Biblioteca"])
 
     subgraph SistemaBiblioteca ["Sistema Gestione Biblioteca Scolastica"]
         UC1(["Consultare catalogo e cercare risorse"])
