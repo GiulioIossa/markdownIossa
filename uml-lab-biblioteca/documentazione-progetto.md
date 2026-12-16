@@ -46,9 +46,9 @@ flowchart LR
         UC1(["Consultare catalogo e cercare risorse"])
         UC2(["Richiedere prestito"])
         UC3(["Registrare prestito"])
-        UC4(["Inizializzare prestito"])
-        UC5(["Registrare prestito"])
-        UC6(["Inizializzare prestito"])
+        UC4(["Verificare disponibilità copia"])
+        UC5(["Segnalare ritardo/sollecito "])
+        UC6(["Registrare restituzione"])
     end
 
     Studente --> UC1
