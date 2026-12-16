@@ -1,6 +1,6 @@
 # Documentazione del Progetto: Gestione Biblioteca Scolastica
 
-> **Come compilare questo template:** inserisci solo `{{DA COMPILARE: Nome e Cognome}}` e `{{DA COMPILARE: Classe}}`. Il resto del documento è già impostato come base per le prossime esercitazioni.
+
 
 **Autore:** `GIULIO IOSSA`
 **Classe:** `4F`
@@ -36,7 +36,6 @@ Il sistema supporta la gestione di base di una biblioteca scolastica: consultazi
 
 ---
 ## 3. Diagramma dei Casi d'Uso
-*(Da completare nella Lezione 2 con Mermaid)*
 ```mermaid
 flowchart LR
     Studente(["🎓 Studente"])
