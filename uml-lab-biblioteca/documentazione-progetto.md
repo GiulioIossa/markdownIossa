@@ -66,8 +66,8 @@ flowchart LR
     classDef actor fill:#1e3a8a,stroke:#3b82f6,color:#fff,stroke-width:2px;
     classDef usecase fill:#2563eb,stroke:#1d4ed8,color:#fff,stroke-width:2px;
 
-    class Studente,Docente actor;
-    class UC1,UC2,UC3 usecase;
+    class Studente,Docente,Biblio actor;
+    class UC1,UC2,UC3,UC4,UC5,UC6 usecase;
 ```
 
 ---
