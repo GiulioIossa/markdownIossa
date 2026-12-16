@@ -45,8 +45,8 @@ flowchart LR
     subgraph SistemaBiblioteca ["Sistema Gestione Biblioteca Scolastica"]
         UC1(["Consultare catalogo e cercare risorse"])
         UC2(["Richiedere prestito"])
-        UC3(["Richiedere prestito"])
-        UC4(["Registrare prestito"])
+        UC3(["Registrare prestito"])
+        UC4(["Inizializzare prestito"])
         UC5(["Registrare prestito"])
         UC6(["Registrare prestito"])
     end
