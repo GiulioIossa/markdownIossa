@@ -61,7 +61,8 @@ flowchart LR
     Biblio --> UC4
 
     UC2 -.->|"&lt;&lt;include&gt;&gt;"| UC5
-    {{DA COMPLETARE: aggiungi <<include>> di UC3 verso UC5 e <<extend>> di UC6 verso UC4}}
+    UC3 -.->|"&lt;&lt;include&gt;&gt;"| UC5
+    UC6 -.->|"&lt;&lt;extend&gt;&gt;"| UC4
 
     classDef actor fill:#1e3a8a,stroke:#3b82f6,color:#fff,stroke-width:2px;
     classDef usecase fill:#2563eb,stroke:#1d4ed8,color:#fff,stroke-width:2px;
