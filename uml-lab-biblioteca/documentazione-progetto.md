@@ -41,20 +41,24 @@ Il sistema supporta la gestione di base di una biblioteca scolastica: consultazi
 flowchart LR
     Studente(["🎓 Studente"])
     Docente(["👩‍🏫 Docente"])
-    {{DA COMPLETARE: aggiungi l'attore Biblio}}
+    Biblio([" Biblioteca"])
 
     subgraph SistemaBiblioteca ["Sistema Gestione Biblioteca Scolastica"]
         UC1(["Consultare catalogo e cercare risorse"])
         UC2(["Richiedere prestito"])
         UC3(["Registrare prestito"])
-        {{DA COMPLETARE: aggiungi UC4, UC5 e UC6}}
+        UC4(["Registrare prestito"])
+        UC5(["Registrare prestito"])
+        UC6(["Registrare prestito"])
     end
 
     Studente --> UC1
     Studente --> UC2
     Docente --> UC1
     Docente --> UC2
-    {{DA COMPLETARE: collega Biblio a UC1, UC3 e UC4}}
+    Biblio --> UC1
+    Biblio --> UC3
+    Biblio --> UC4
 
     UC2 -.->|"&lt;&lt;include&gt;&gt;"| UC5
     {{DA COMPLETARE: aggiungi <<include>> di UC3 verso UC5 e <<extend>> di UC6 verso UC4}}
